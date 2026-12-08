@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c1b15">
+<title>Abid Market — Katalog Layanan</title>
+<style>
+:root{--bg:#0c1b15;--panel:#172b23;--muted:#b5c9bf;--line:#547468;--mint:#a7f0cb;--green:#57dda0;--yellow:#ffdc4d;--ink:#102019}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#edf7f1;font:16px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+.wrap{max-width:1080px;margin:auto;padding:24px}
+header{border-bottom:3px solid #29483b;padding:18px 0 22px;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.brand{font-size:23px;font-weight:900;letter-spacing:.7px}.brand span{color:var(--green)}
+.pill{border:1px solid var(--line);border-radius:999px;padding:8px 13px;color:var(--mint);font-size:13px}
+.breadcrumb{margin:42px 0 30px;color:var(--muted)}.breadcrumb b{color:#edf7f1;font-weight:500}
+h1{font-size:clamp(34px,6vw,54px);line-height:1.05;margin:0 0 14px;letter-spacing:-1.8px}
+.sub{color:var(--muted);font-size:18px;margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.card{background:var(--panel);border:3px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:7px 8px 0 #050d09;display:flex;flex-direction:column;min-width:0}
+.art{height:172px;display:grid;place-items:center;color:var(--ink);font-size:58px;background:#dcebe3}
+.art.green{background:var(--green)}.art.mint{background:var(--mint)}.art.yellow{background:var(--yellow)}
+.art.dark{background:linear-gradient(135deg,#c9f5df,#6edca8);font-size:24px;font-weight:1000;text-align:center;padding:20px}
+.content{padding:18px;display:flex;flex-direction:column;flex:1}
+.category{color:var(--muted);font-size:16px;margin-bottom:7px}
+h2{font-size:23px;line-height:1.2;margin:0 0 12px}
+.desc{color:var(--muted);margin:0 0 18px;min-height:48px}
+.price{font-size:30px;font-weight:800;letter-spacing:-1px;margin-top:auto;margin-bottom:16px}
+button,.order{appearance:none;border:3px solid #6c9e87;background:var(--green);color:var(--ink);font:700 17px inherit;border-radius:17px;padding:15px 17px;text-align:center;text-decoration:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.order:hover{filter:brightness(1.07);transform:translateY(-1px)}
+.notice{margin:30px 0 10px;border:1px solid #385c4b;background:#11241b;border-radius:18px;padding:18px;color:var(--muted)}
+footer{padding:30px 0 16px;text-align:center;color:#90aa9d;font-size:13px}
+@media(max-width:620px){.wrap{padding:18px}.grid{gap:14px}.art{height:130px}.content{padding:14px}.category{font-size:14px}h2{font-size:19px}.desc{font-size:14px;min-height:60px}.price{font-size:25px}.order{font-size:14px;padding:12px}.card{border-radius:20px}.breadcrumb{margin-top:30px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="brand">ABID <span>MARKET</span></div><div class="pill">KATALOG LAYANAN</div></header>
+<div class="breadcrumb"><u>Beranda</u>　›　<u>Katalog</u></div>
+<h1>Katalog Layanan</h1>
+<p class="sub">Pilih layanan yang kamu butuhkan.</p>
+<main class="grid" id="catalog">
+<article class="card"><div class="art">📣</div><div class="content"><div class="category">Jasa Promosi</div><h2>Jasa Post Akun</h2><p class="desc">Promosikan akun game atau produkmu agar lebih dikenal.</p><div class="price">Rp1.000</div><a class="order" href="#" data-product="Jasa Post Akun">Pesan layanan <span>→</span></a></div></article>
+<article class="card"><div class="art dark">ABID<br>MARKET</div><div class="content"><div class="category">Produk Digital</div><h2>Desain Logo JB</h2><p class="desc">Logo toko jual beli dengan tampilan keren dan profesional.</p><div class="price">Rp10.000</div><a class="order" href="#" data-product="Desain Logo JB">Pesan produk <span>↗</span></a></div></article>
+<article class="card"><div class="art yellow">🎬</div><div class="content"><div class="category">Video Editing</div><h2>Video Cinematic</h2><p class="desc">Edit video dengan gerakan kamera dan nuansa sinematik.</p><div class="price">Hubungi admin</div><a class="order" href="#" data-product="Video Cinematic">Pesan layanan <span>→</span></a></div></article>
+<article class="card"><div class="art green">♙</div><div class="content"><div class="category">Jasa Game</div><h2>Joki Harian</h2><p class="desc">Bantuan push rank dan layanan game sesuai kebutuhan.</p><div class="price">Hubungi admin</div><a class="order" href="#" data-product="Joki Harian">Pesan layanan <span>→</span></a></div></article>
+<article class="card"><div class="art mint">🎮</div><div class="content"><div class="category">Jual Beli Akun</div><h2>Akun Game</h2><p class="desc">Temukan akun game pilihan. Stok dan detail melalui admin.</p><div class="price">Cek stok</div><a class="order" href="#" data-product="Akun Game">Tanya stok <span>→</span></a></div></article>
+<article class="card"><div class="art">💬</div><div class="content"><div class="category">Bantuan</div><h2>Konsultasi Admin</h2><p class="desc">Tanyakan produk, layanan, atau proses pemesanan.</p><div class="price">Gratis</div><a class="order" href="#" data-product="Konsultasi Admin">Hubungi admin <span>↗</span></a></div></article>
+</main>
+<div class="notice"><strong style="color:#edf7f1">Butuh bantuan?</strong><br>Tekan tombol pesan pada produk untuk menghubungi admin. Nomor WhatsApp bisa dipasang setelah kamu mengirimkannya.</div>
+<footer>© 2026 Abid Market. All rights reserved.</footer>
+</div>
+<script>
+/* Ganti nomor di bawah dengan nomor WhatsApp admin, format 628xxxxxxxxxx */
+const WHATSAPP_NUMBER = "";
+document.querySelectorAll("[data-product]").forEach(link=>{
+  link.addEventListener("click",event=>{
+    event.preventDefault();
+    const product=link.dataset.product;
+    if(!WHATSAPP_NUMBER){alert("Nomor WhatsApp admin belum dipasang. Kirim nomor WhatsApp agar tombol pesan aktif.");return;}
+    const message=encodeURIComponent("Halo Abid Market, saya ingin memesan: "+product);
+    window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+message,"_blank");
+  });
+});
+</script>
+</body>
+</html>
